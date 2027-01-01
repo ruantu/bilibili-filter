@@ -1,0 +1,17 @@
+html[hide-space-page-sidebar-feedback] {
+    #app .space-float {
+        height: fit-content !important;
+        .float-button:nth-last-child(3) {
+            display: none !important;
+        }
+    }
+}
+
+html[hide-space-page-sidebar-revert] {
+    #app .space-float {
+        height: fit-content !important;
+        .float-button:nth-last-child(2) {
+            display: none !important;
+        }
+    }
+}

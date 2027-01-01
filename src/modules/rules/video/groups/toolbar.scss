@@ -1,0 +1,99 @@
+html[video-page-simple-video-share-popover] {
+    .video-share-popover .video-share-dropdown {
+        .dropdown-bottom {
+            display: none !important;
+        }
+        .dropdown-top {
+            padding: 15px !important;
+            .dropdown-top-right {
+                display: none !important;
+            }
+            .dropdown-top-left {
+                padding-right: 0 !important;
+            }
+        }
+    }
+}
+
+html[video-page-hide-video-share-popover] {
+    .video-share-popover {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-triple-oldfan-entry] {
+    .triple-oldfan-entry {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-below-info-video-ai-assistant] {
+    .video-toolbar-right .video-ai-assistant {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-below-info-video-complaint] {
+    .video-toolbar-right .video-complaint {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-below-info-video-note] {
+    .video-toolbar-right .video-note {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-below-info-video-report-menu] {
+    .video-toolbar-right .video-tool-more {
+        display: none !important;
+    }
+}
+
+html[video-page-unfold-below-info-desc] {
+    #v_desc,
+    .video-desc-container {
+        margin-bottom: 0 !important;
+        .basic-desc-info {
+            height: auto !important;
+        }
+        .toggle-btn {
+            display: none !important;
+        }
+    }
+}
+
+html[video-page-hide-below-info-desc] {
+    #v_desc {
+        display: none !important;
+    }
+
+    .video-desc-container {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-below-info-tag] {
+    #v_tag,
+    .video-tag-container {
+        visibility: hidden !important;
+        height: 0 !important;
+        margin: 0 0 10px !important;
+    }
+}
+
+html[video-page-hide-below-activity-vote] {
+    .video-resource-list,
+    #activity_vote,
+    .activity-m-v1 {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-below-bannerAd] {
+    #bannerAd,
+    .left-container .left-banner {
+        display: none !important;
+    }
+}

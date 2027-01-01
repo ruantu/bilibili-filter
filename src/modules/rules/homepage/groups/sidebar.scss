@@ -1,0 +1,56 @@
+html[homepage-hide-desktop-download-tip] {
+    .desktop-download-tip {
+        display: none !important;
+    }
+}
+
+html[homepage-hide-trial-feed-wrap] {
+    .trial-feed-wrap {
+        display: none !important;
+    }
+}
+
+html[homepage-hide-feed-roll-btn] {
+    .feed-roll-btn {
+        display: none !important;
+    }
+}
+
+html[homepage-hide-watchlater-pip-button] {
+    .watchlater-pip-button {
+        display: none !important;
+    }
+}
+
+html[homepage-hide-adcard-button] {
+    .adcard,
+    .fixed-card .btn-ad,
+    .palette-button-adcard,
+    .palette-button-wrap .adcard-content {
+        display: none !important;
+    }
+}
+
+html[homepage-hide-flexible-roll-btn-text] {
+    .palette-button-wrap .flexible-roll-btn .btn-text {
+        display: none !important;
+    }
+}
+
+html[homepage-hide-flexible-roll-btn] {
+    .palette-button-wrap .flexible-roll-btn {
+        display: none !important;
+    }
+}
+
+html[homepage-hide-feedback] {
+    .palette-button-wrap .storage-box {
+        display: none !important;
+    }
+}
+
+html[homepage-hide-top-btn] {
+    .palette-button-wrap .to-top-btn {
+        display: none !important;
+    }
+}

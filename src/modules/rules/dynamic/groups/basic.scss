@@ -1,0 +1,30 @@
+html[hide-dynamic-page-fixed-header] {
+    .fixed-header .bili-header__bar {
+        position: relative !important;
+    }
+
+    aside.right section.sticky {
+        top: 15px !important;
+    }
+
+    .bili-header.bili-header--fixed .bili-header__bar {
+        position: relative !important;
+    }
+}
+
+html[exchange-dynamic-page-left-right-aside] {
+    aside.left {
+        order: 3;
+        margin-right: 0 !important;
+    }
+    main {
+        order: 2;
+    }
+    aside.right {
+        order: 1;
+        margin-right: 12px !important;
+    }
+    .bili-dyn-sidebar {
+        order: 4;
+    }
+}

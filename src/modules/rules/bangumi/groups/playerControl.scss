@@ -1,0 +1,113 @@
+html[video-page-hide-bpx-player-ctrl-prev] {
+    .bpx-player-ctrl-prev {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-play] {
+    .bpx-player-ctrl-play {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-next] {
+    .bpx-player-ctrl-next {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-flac] {
+    .bpx-player-ctrl-flac {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-quality] {
+    .bpx-player-ctrl-quality {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-eplist] {
+    .bpx-player-ctrl-eplist {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-playbackrate] {
+    .bpx-player-ctrl-playbackrate {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-subtitle] {
+    .bpx-player-ctrl-subtitle {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-volume] {
+    .bpx-player-ctrl-volume {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-setting] {
+    .bpx-player-ctrl-setting {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-pip] {
+    .bpx-player-ctrl-pip {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-wide] {
+    .bpx-player-ctrl-wide {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-web] {
+    .bpx-player-ctrl-web {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-ctrl-full] {
+    .bpx-player-ctrl-full {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-pbp-pin] {
+    .bpx-player-pbp-pin {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-bpx-player-shadow-progress-area] {
+    .bpx-player-shadow-progress-area {
+        display: none !important;
+    }
+    .bpx-player-pbp:not(.show) {
+        bottom: 0 !important;
+    }
+}
+
+html[video-page-show-bpx-player-shadow-progress-area-fullscreen] {
+    #bilibili-player [data-screen='full'][data-ctrl-hidden='true'] {
+        .bpx-player-shadow-progress-area {
+            opacity: 1 !important;
+            visibility: visible !important;
+        }
+    }
+}
+
+html[video-page-show-bpx-player-pbp] {
+    .bpx-player-pbp:not(.show) {
+        opacity: 1 !important;
+    }
+}

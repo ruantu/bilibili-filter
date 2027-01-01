@@ -1,0 +1,11 @@
+html[hide-search-page-customer-service] {
+    .side-buttons div:has(> a[href*='customer-service']) {
+        display: none !important;
+    }
+}
+
+html[hide-search-page-btn-to-top] {
+    .side-buttons .btn-to-top-wrap {
+        display: none !important;
+    }
+}

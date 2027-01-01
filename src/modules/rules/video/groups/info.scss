@@ -1,0 +1,63 @@
+html[video-page-unfold-video-info-title] {
+    .video-info-container {
+        height: fit-content !important;
+        margin-bottom: 15px;
+        .video-title,
+        .video-title-href {
+            margin-right: unset !important;
+            text-wrap: wrap !important;
+            flex-shrink: 1 !important;
+        }
+        .show-more {
+            display: none !important;
+        }
+    }
+}
+
+html[video-page-hide-video-info-danmaku-count] {
+    .video-info-detail,
+    .video-info-meta {
+        .dm {
+            display: none !important;
+        }
+    }
+}
+
+html[video-page-hide-video-info-pubdate] {
+    .video-info-detail,
+    .video-info-meta {
+        .pubdate-ip {
+            display: none !important;
+        }
+    }
+}
+
+html[video-page-hide-video-info-copyright] {
+    .video-info-detail,
+    .video-info-meta {
+        .copyright {
+            display: none !important;
+        }
+    }
+}
+
+html[video-page-hide-video-info-honor] {
+    .video-info-detail,
+    .video-info-meta {
+        .honor-rank,
+        .honor-weekly,
+        .honor-history {
+            display: none !important;
+        }
+    }
+}
+
+html[video-page-hide-video-info-argue] {
+    .video-info-detail,
+    .video-info-meta {
+        .argue,
+        .video-argue {
+            display: none !important;
+        }
+    }
+}

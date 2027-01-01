@@ -1,0 +1,64 @@
+html[video-page-simple-video-share-popover] {
+    #share-container-id {
+        [class^='Share_boxBottom'] {
+            display: none !important;
+        }
+        [class^='Share_boxTop'] {
+            padding: 15px !important;
+        }
+        [class^='Share_boxTopRight'] {
+            display: none !important;
+        }
+        [class^='Share_boxTopLeft'] {
+            padding: 0 !important;
+        }
+    }
+}
+
+html[video-page-hide-video-share-popover] {
+    #share-container-id [class^='Share_share'] {
+        display: none !important;
+    }
+}
+
+html[bangumi-page-hide-watch-together] {
+    .toolbar span:has(> #watch_together_tab) {
+        display: none !important;
+    }
+}
+
+html[bangumi-page-hide-toolbar] {
+    .player-left-components .toolbar {
+        display: none !important;
+    }
+}
+
+html[bangumi-page-hide-media-info] {
+    [class^='mediainfo_mediaInfo'] {
+        display: none !important;
+    }
+}
+
+html[bangumi-page-simple-media-info] {
+    [class^='mediainfo_btnHome'],
+    [class^='upinfo_upInfoCard'] {
+        display: none !important;
+    }
+    [class^='mediainfo_score'] {
+        font-size: 25px !important;
+    }
+    [class^='mediainfo_mediaDesc']:has(+ [class^='mediainfo_media_desc_section']) {
+        visibility: hidden !important;
+        height: 0 !important;
+        margin-bottom: 8px !important;
+    }
+    [class^='mediainfo_media_desc_section'] {
+        height: 60px !important;
+    }
+}
+
+html[bangumi-page-hide-sponsor-module] {
+    #sponsor_module {
+        display: none !important;
+    }
+}

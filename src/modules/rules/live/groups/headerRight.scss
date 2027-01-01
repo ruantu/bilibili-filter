@@ -1,0 +1,35 @@
+html[live-page-header-avatar] {
+    #right-part .user-panel {
+        display: none !important;
+    }
+}
+
+html[live-page-header-follow-panel] {
+    #right-part .shortcut-item:has(.follow-panel-set) {
+        display: none;
+    }
+}
+
+html[live-page-header-platform-service] {
+    #right-part .platform-service-ctnr {
+        display: none;
+    }
+}
+
+html[live-page-header-recharge] {
+    #right-part .shortcut-item:has(.item-icon-recharge) {
+        display: none;
+    }
+}
+
+html[live-page-header-bili-download-panel] {
+    #right-part .shortcut-item:has(.bili-download-panel, .item-icon-electronDownload) {
+        display: none;
+    }
+}
+
+html[live-page-header-go-live] {
+    #right-part .shortcut-item:has(.download-panel-ctnr, .startlive-btn) {
+        visibility: hidden;
+    }
+}

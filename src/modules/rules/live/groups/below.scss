@@ -1,0 +1,32 @@
+html[live-page-flip-view] {
+    .flip-view {
+        display: none !important;
+    }
+}
+
+html[live-page-room-info-ctnr] {
+    #sections-vm .room-info-ctnr {
+        display: none !important;
+    }
+}
+
+html[live-page-room-feed] {
+    #sections-vm .room-feed {
+        display: none !important;
+    }
+}
+
+html[live-page-announcement-cntr] {
+    #sections-vm .room-detail-box {
+        display: none !important;
+    }
+}
+
+html[live-page-sections-vm] {
+    #sections-vm {
+        display: none !important;
+    }
+    .room-bg {
+        min-height: 99vh !important;
+    }
+}

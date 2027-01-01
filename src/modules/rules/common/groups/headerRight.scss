@@ -1,0 +1,114 @@
+html[common-hide-nav-avatar] {
+    .right-entry li.header-avatar-wrap {
+        display: none !important;
+    }
+
+    .right-entry__main .header-avatar-wrap {
+        display: none !important;
+    }
+}
+
+html[common-hide-nav-vip] {
+    .right-entry .vip-wrap {
+        display: none !important;
+    }
+
+    .right-entry__main .vip-entry {
+        display: none !important;
+    }
+}
+
+html[common-hide-nav-message] {
+    .right-entry > :nth-child(3),
+    .right-entry li.right-entry--message {
+        display: none !important;
+    }
+
+    .right-entry__main .message-entry {
+        display: none !important;
+    }
+}
+
+html[common-hide-nav-message-red-num] {
+    .right-entry > :nth-child(3),
+    .right-entry li.right-entry--message {
+        .red-num--message,
+        .red-point--message {
+            display: none !important;
+        }
+    }
+
+    .right-entry__main .message-entry {
+        .red-num,
+        .red-point {
+            display: none !important;
+        }
+    }
+}
+
+html[common-hide-nav-dynamic] {
+    .right-entry > :nth-child(4) {
+        display: none !important;
+    }
+
+    .right-entry__main .dynamic-entry {
+        display: none !important;
+    }
+}
+
+html[common-hide-nav-dynamic-red-num] {
+    .right-entry > :nth-child(4) {
+        .red-num--dynamic,
+        .red-point--dynamic {
+            display: none !important;
+        }
+    }
+
+    .right-entry__main .dynamic-entry .red-num {
+        display: none !important;
+    }
+}
+
+html[common-hide-nav-favorite] {
+    .right-entry > :nth-child(5) {
+        display: none !important;
+    }
+
+    .right-entry__main .favorite-entry {
+        display: none !important;
+    }
+}
+
+html[common-hide-nav-history] {
+    .right-entry > :nth-child(6) {
+        display: none !important;
+    }
+
+    .right-entry__main .history-entry {
+        display: none !important;
+    }
+}
+
+html[common-hide-nav-member] {
+    .right-entry > :nth-child(7) {
+        display: none !important;
+    }
+
+    .right-entry__main .history-entry + .right-entry__item {
+        display: none !important;
+    }
+}
+
+html[common-hide-nav-upload] {
+    .right-entry li.right-entry-item--upload {
+        visibility: hidden !important;
+    }
+
+    [class^='BiliHeaderV3_headerUploadEntry'] {
+        visibility: hidden !important;
+    }
+
+    .right-entry__main .upload-entry {
+        visibility: hidden !important;
+    }
+}

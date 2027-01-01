@@ -1,0 +1,44 @@
+html[bangumi-page-hide-right-container-section-height] {
+    .plp-r [class^='vipPaybar_'],
+    .plp-r [class^='paybar_'] {
+        display: none !important;
+    }
+}
+
+html[video-page-unfold-right-container-danmaku] {
+    #danmukuBox .bui-collapse-wrap:not(.bui-collapse-wrap-folded) {
+        max-height: fit-content !important;
+        .bui-collapse-body {
+            height: fit-content !important;
+        }
+        .bpx-player-wraplist,
+        .bpx-player-filter-wrap,
+        .bpx-player-dm-wrap,
+        .bpx-player-dm-container,
+        .bui-area,
+        .bui-long-list-wrap {
+            max-height: fit-content !important;
+        }
+    }
+}
+
+html[video-page-hide-right-container-danmaku] {
+    #danmukuBox {
+        display: none !important;
+    }
+}
+
+html[bangumi-page-hide-eplist-badge] {
+    [class^='eplist_ep_list_wrapper'] [class^='imageListItem_badge']:not([style*='#00C0FF']) {
+        display: none !important;
+    }
+    [class^='eplist_ep_list_wrapper'] [class^='numberListItem_badge']:not([style*='#00C0FF']) {
+        display: none !important;
+    }
+}
+
+html[bangumi-page-hide-recommend] {
+    .plp-r [class^='recommend_wrap'] {
+        display: none !important;
+    }
+}

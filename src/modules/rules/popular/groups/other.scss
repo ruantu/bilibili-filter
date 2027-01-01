@@ -1,0 +1,17 @@
+html[popular-hot-hide-tag] {
+    .popular-list .rcmd-tag {
+        display: none !important;
+    }
+}
+
+html[popular-weekly-hide-hint] {
+    .weekly-list .weekly-hint {
+        display: none !important;
+    }
+}
+
+html[popular-history-hide-hint] {
+    .history-list .history-hint {
+        display: none !important;
+    }
+}

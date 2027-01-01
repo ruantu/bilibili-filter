@@ -1,0 +1,32 @@
+html[video-page-hide-emoji-popover] {
+    bili-emoji-popover {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-comment] {
+    #commentapp bili-comments,
+    #comment-module {
+        display: none !important;
+    }
+}
+
+html[dynamic-page-hide-all-comment] {
+    .bili-comment-container,
+    .comment-wrap bili-comments {
+        display: none !important;
+    }
+    .bili-opus-view {
+        border-radius: 6px !important;
+    }
+    .opus-detail {
+        margin-bottom: 10px !important;
+        min-height: unset !important;
+    }
+    #app .content .dyn-tabs {
+        display: none !important;
+    }
+    #app .content .card {
+        padding-bottom: 30px !important;
+    }
+}

@@ -1,0 +1,156 @@
+html[live-page-head-web-player-icon-feedback] {
+    .web-player-icon-feedback {
+        display: none !important;
+    }
+}
+
+html[live-page-head-web-player-shop-popover-vm] {
+    #shop-popover-vm {
+        display: none !important;
+    }
+}
+
+html[live-page-web-player-interactive-sticker] {
+    #interactive-sticker-vm {
+        display: none !important;
+    }
+}
+
+html[live-page-head-web-player-awesome-pk-vm] {
+    #pk-vm,
+    #awesome-pk-vm,
+    #universal-pk-vm {
+        display: none !important;
+    }
+}
+
+html[live-page-web-player-watermark] {
+    .web-player-icon-roomStatus {
+        display: none !important;
+    }
+
+    .blur-edges-ctnr {
+        display: none !important;
+    }
+
+    .web-player-module-area-mask {
+        backdrop-filter: none !important;
+    }
+}
+
+html[live-page-hide-web-player-background] {
+    #fullscreen-container {
+        --first-frame-bg: unset !important;
+    }
+    .pure_room_root #live-player {
+        background-color: black !important;
+    }
+}
+
+html[live-page-head-web-player-announcement-wrapper] {
+    #live-player .announcement-wrapper {
+        display: none !important;
+    }
+}
+
+html[live-page-head-web-player-game-id] {
+    #game-id {
+        display: none !important;
+    }
+}
+
+html[live-page-head-web-player-research-container] {
+    .research-container {
+        display: none !important;
+    }
+}
+
+html[live-page-head-web-player-live-lottery] {
+    #anchor-guest-box-id {
+        display: none !important;
+    }
+    .m-nobar__popup-container:has(iframe[src^='https://live.bilibili.com/p/html/live-lottery/lottery-user.html']) {
+        display: none !important;
+    }
+}
+
+html[live-page-combo-danmaku] {
+    .danmaku-item-container > div.combo {
+        display: none !important;
+    }
+    .bilibili-combo-danmaku-container {
+        display: none !important;
+    }
+}
+
+html[live-page-clean-all-danmaku-small-emoji] {
+    .danmaku-item-container {
+        .bili-dm-emoji,
+        .bili-danmaku-x-dm-emoji {
+            display: none !important;
+        }
+    }
+}
+
+html[live-page-clean-all-danmaku-big-emoji] {
+    .danmaku-item-container .bili-danmaku-x-dm img[style*='width:45px'] {
+        display: none !important;
+    }
+}
+
+html[live-page-gift-control-vm] {
+    #gift-control-vm {
+        display: none !important;
+    }
+
+    body:not(.pure_room_root, .player-full-win) {
+        .fullscreen-container-paddingbox {
+            height: 0 !important;
+            border-bottom-left-radius: 12px;
+            border-bottom-right-radius: 12px;
+            overflow: hidden;
+            #fullscreen-container {
+                grid-template-rows: minmax(0, 1fr) auto !important;
+                .gift-control-section {
+                    display: none !important;
+                }
+            }
+        }
+    }
+}
+
+html[live-page-gift-control-vm-show-lottery] {
+    body:not(.pure_room_root, .player-full-win) {
+        #gift-control-vm:not(:has(.anchor-lottery-entry, .gift-lottery)) {
+            display: none !important;
+        }
+        #gift-control-vm:has(.anchor-lottery-entry, .gift-lottery) {
+            height: 0 !important;
+            .gift-panel {
+                display: none;
+            }
+            .out-part {
+                padding-right: 10px !important;
+                position: fixed;
+                left: 0;
+                top: calc(100vh - 120px);
+            }
+        }
+        .fullscreen-container-paddingbox {
+            height: 0 !important;
+            border-bottom-left-radius: 12px;
+            border-bottom-right-radius: 12px;
+            overflow: hidden;
+            #fullscreen-container {
+                grid-template-rows: minmax(0, 1fr) auto !important;
+
+            }
+        }
+    }
+}
+
+html[live-page-fullscreen-danmaku-vm] {
+    #fullscreen-danmaku-vm {
+        display: none !important;
+    }
+}

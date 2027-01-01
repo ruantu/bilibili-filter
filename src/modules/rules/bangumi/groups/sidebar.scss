@@ -1,0 +1,23 @@
+html[bangumi-page-hide-sidenav-issue] {
+    [class^='navTools_navMenu'] [title='新版反馈'] {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-sidenav-mini] {
+    [class^='navTools_navMenu'] [title='点击打开迷你播放器'] {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-sidenav-customer-service] {
+    [class^='navTools_navMenu'] [title='帮助反馈'] {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-sidenav-back-to-top] {
+    [class^='navTools_navMenu'] [title='返回顶部'] {
+        display: none !important;
+    }
+}

@@ -1,0 +1,329 @@
+html[video-page-right-container-sticky-optimize] {
+    .right-container {
+        display: flex !important;
+        .right-container-inner {
+            width: 100% !important;
+            position: sticky !important;
+            top: unset !important;
+            align-self: flex-end !important;
+            min-height: calc(100vh - 64px) !important;
+
+            // fix #87, #84
+            max-width: 100% !important;
+            padding-bottom: 0 !important;
+        }
+    }
+
+    .right-container-inner {
+        min-height: calc(100vh - 304px) !important;
+        bottom: 240px !important;
+    }
+    body:has(.mini-player-window:not(.on)) .right-container-inner {
+        min-height: calc(100vh - 74px) !important;
+        bottom: 10px !important;
+    }
+}
+
+html[video-page-right-container-sticky-disable] {
+    .right-container-inner {
+        position: static !important;
+    }
+}
+
+html[video-page-hide-right-container-ad] {
+    .right-container {
+        #slide_ad,
+        .video-card-ad-small,
+        .video-card-ad-small-inner,
+        .video-page-special-card-small {
+            display: none !important;
+        }
+        #reco_list,
+        .recommend-list-v1 {
+            margin-top: 0 !important;
+        }
+    }
+}
+
+html[video-page-hide-right-container-operator-card-small] {
+    .right-container .video-page-operator-card-small {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-right-container-video-page-game-card-small] {
+    .right-container .video-page-game-card-small {
+        display: none !important;
+    }
+}
+
+html[video-page-unfold-right-container-danmaku] {
+    #danmukuBox .bui-collapse-wrap:not(.bui-collapse-wrap-folded) {
+        max-height: fit-content !important;
+        .bui-collapse-body {
+            height: fit-content !important;
+        }
+        .bpx-player-wraplist,
+        .bpx-player-filter-wrap,
+        .bpx-player-dm-wrap,
+        .bpx-player-dm-container,
+        .bui-area,
+        .bui-long-list-wrap {
+            max-height: fit-content !important;
+        }
+    }
+}
+
+html[video-page-hide-right-container-danmaku] {
+    // 不可使用 display:none 否则播放器宽屏模式下danmukuBox的margin-top失效，导致视频覆盖右侧列表
+    #danmukuBox {
+        visibility: hidden !important;
+        height: 0 !important;
+        margin-bottom: 0 !important;
+    }
+}
+
+html[video-page-hide-right-container-reco-list-next-play-next-button] {
+    .right-container .next-play {
+        .next-button,
+        .continuous-btn {
+            display: none !important;
+        }
+    }
+}
+
+html[video-page-hide-right-container-reco-list-next-play] {
+    .right-container .next-play {
+        display: none !important;
+    }
+    .right-container .rec-list {
+        margin-top: 0 !important;
+    }
+}
+
+html[video-page-hide-right-container-multi-page-add-counter] {
+    .video-pod__list {
+        &.multip.list {
+            counter-reset: section-counter;
+
+            .video-pod__item {
+                &::before {
+                    counter-increment: section-counter;
+                    content: 'P' counter(section-counter);
+                    font-size: 15px;
+                    margin-right: 10px;
+                    transition: color 0.2s;
+                }
+                &.active::before,
+                &:hover::before {
+                    color: var(--brand_blue);
+                }
+            }
+            &:has(.video-pod__item:nth-child(10)) .video-pod__item:nth-child(-n + 9)::before {
+                content: 'P0' counter(section-counter) !important;
+            }
+        }
+        &.section .multi-p .page-list {
+            counter-reset: section-counter;
+            .simple-base-item {
+                &::before {
+                    counter-increment: section-counter;
+                    content: 'P' counter(section-counter);
+                    font-size: 15px;
+                    margin-right: 8px;
+                    transition: color 0.2s;
+                }
+                &.active::before,
+                &:hover::before {
+                    color: var(--brand_blue);
+                }
+            }
+        }
+    }
+}
+
+html[video-page-right-container-section-unfold-title] {
+    .video-pod.video-pod {
+        .section,
+        .multip {
+            .video-pod__item {
+                .title {
+                    height: fit-content !important;
+                }
+                .title-txt {
+                    -webkit-line-clamp: 2 !important;
+                    line-height: 21px !important;
+                    margin-top: 4px !important;
+                    margin-bottom: 4px !important;
+                }
+            }
+        }
+    }
+}
+
+html[video-page-hide-right-container-section-height] {
+    .video-sections-content-list,
+    .video-pod__body {
+        height: fit-content !important;
+        max-height: 340px !important;
+    }
+}
+
+html[video-page-hide-right-container-section-play-num] {
+    .base-video-sections-v1 .play-num {
+        display: none !important;
+    }
+    .video-sections-head_second-line .play-num {
+        display: none !important;
+    }
+    .video-pod__header .total-view {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-right-container-section-abstract] {
+    .base-video-sections-v1 .abstract {
+        display: none !important;
+    }
+    .base-video-sections-v1 .second-line_left img {
+        display: none !important;
+    }
+    .video-sections-head_second-line .abstract {
+        display: none !important;
+    }
+    .video-sections-head_second-line .second-line_left img {
+        display: none !important;
+    }
+    .video-pod__header .pod-description-reference {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-right-container-section-subscribe] {
+    .base-video-sections-v1 .second-line_right {
+        display: none !important;
+    }
+    .video-sections-head_second-line .second-line_right {
+        display: none !important;
+    }
+    .video-pod__header .subscribe-btn {
+        display: none !important;
+    }
+}
+
+html[video-page-right-container-set-info-bottom] {
+    :is(.video-page-card-small, .video-page-operator-card-small, .recommend-list-container .video-card)
+        .card-box
+        .info {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+    :is(.video-page-card-small, .video-page-operator-card-small, .recommend-list-container .video-card)
+        .card-box
+        .info
+        .upname {
+        margin-top: auto !important;
+    }
+}
+
+html[video-page-hide-right-container-duration] {
+    .right-container .card-box .duration {
+        display: none !important;
+    }
+
+    .recommend-list-container .duration {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-right-container-reco-list-rec-list-info-up] {
+    .right-container .info {
+        .upname {
+            visibility: hidden !important;
+        }
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .recommend-list-container .info {
+        .upname {
+            display: none !important;
+        }
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
+
+html[video-page-hide-right-container-reco-list-rec-list-info-plays] {
+    .right-container .info {
+        .playinfo {
+            display: none !important;
+        }
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .recommend-list-container .info .playinfo {
+        display: none !important;
+    }
+    .recommend-list-container .info {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
+
+html[video-page-hide-right-container-reco-list-rec-footer] {
+    .right-container,
+    .playlist-container--right {
+        .rec-footer {
+            display: none !important;
+        }
+    }
+}
+
+html[video-page-hide-right-container-reco-list-rec-list] {
+    .right-container {
+        .rec-list,
+        .rec-footer {
+            display: none !important;
+        }
+    }
+
+    .playlist-container--right .recommend-list-container {
+        display: none !important;
+    }
+}
+
+html[video-page-hide-right-container-right-bottom-banner] {
+    #right-bottom-banner,
+    .right-bottom-banner {
+        display: none !important;
+    }
+
+    body:has(.mini-player-window:not(.on)) .right-container-inner {
+        padding-bottom: 10px !important;
+    }
+}
+
+html[video-page-hide-right-container-live] {
+    .right-container .pop-live-small-mode {
+        display: none !important;
+    }
+
+    body:has(.mini-player-window:not(.on)) .right-container-inner {
+        padding-bottom: 10px !important;
+    }
+}
+
+html[video-page-hide-right-container] {
+    &:not([player-is-wide]) .right-container {
+        display: none !important;
+    }
+}

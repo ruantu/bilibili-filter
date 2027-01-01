@@ -1,0 +1,25 @@
+html[hide-space-page-video-card-danmaku-count] {
+    .bili-video-card .bili-cover-card__stats .bili-cover-card__stat:nth-child(2):not(:last-child) {
+        display: none !important;
+    }
+}
+
+html[increase-space-page-video-card-font-size] {
+    .bili-cover-card {
+        --bili-cover-card-stat-icon-size: 16px !important;
+        --bili-cover-card-stat-font-size: 13px !important;
+    }
+    .bili-video-card {
+        --bili-video-card-title-font-size: 15px !important;
+        --bili-video-card-title-line-height: 23px !important;
+        --bili-video-card-subtitle-font-size: 14px !important;
+        --bili-video-card-subtitle-line-height: 16px !important;
+    }
+}
+
+html[hide-space-page-video-card-charge] {
+    #app .home-section .items__item:has(.sic-BDC-battery_charge_simple_fill),
+    .video-list .upload-video-card:has(.sic-BDC-battery_charge_simple_fill) {
+        display: none !important;
+    }
+}
